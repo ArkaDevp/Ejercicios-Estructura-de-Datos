@@ -8,6 +8,14 @@ retorne la cadena más larga ingresada por el usuario, la solución debe solicit
 el tamaño del arreglo y el ingreso de cada uno de los Strings, la salida de este programa
 debe indicar el índice de donde se encuentra el String más largo y la palabra.
  */
+
+/*
+Nombres:
+Santiago Posada Garcia
+Angelo Acevedo Cano
+Santiago Garcia Castañeda
+*/
+
 public class Ejercicio3 {
     static Scanner sc = new Scanner(System.in);
     public static void main(String[] args) {
