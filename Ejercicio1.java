@@ -12,6 +12,14 @@ uno de ellos; la salida de este programa deberá mostrar la intersección de los
 si no existe intersección el programa debe indicarlo, tenga en cuenta que se debe validar
 los valores ingresados por el usuario.
  */
+
+/*
+Nombres:
+Santiago Posada Garcia
+Angelo Acevedo Cano
+Santiago Garcia Castañeda
+*/
+
 public class Ejercicio1 {
     static Scanner sc = new Scanner(System.in);
     public static void main(String[] args) {
