@@ -7,6 +7,14 @@ Desarrolle una solución que lea un arreglo de 10 números enteros e identifique
 segundo número más grande, La solución debe solicitar por consola el listado de los 10
 números, la salida de este programa debe mostrar el 2 número más grande del arreglo.
  */
+
+/*
+Nombres:
+Santiago Posada Garcia
+Angelo Acevedo Cano
+Santiago Garcia Castañeda
+*/
+
 public class Ejercicio2 {
     static Scanner sc = new Scanner(System.in);
     public static void main(String[] args) {
